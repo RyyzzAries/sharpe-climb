@@ -7,7 +7,7 @@ import { JITOSOL, readPair, SOL } from './pair.js';
 import { SYMBOLS } from './universe.js';
 import { barVariance, createVolatility } from './volatility.js';
 
-const { abs, cbrt, max, min, sqrt } = Math;
+const { abs, max, min, sqrt } = Math;
 const M = SYMBOLS.length;
 const WARMUP = 168;
 const WINDOW = 504; // scored hours
